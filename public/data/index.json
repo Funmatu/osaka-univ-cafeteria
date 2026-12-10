@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T07:48:06.232Z",
-  "generatedAt": "2026-12-09T07:48:06.232Z",
+  "lastUpdated": "2026-12-10T11:24:45.507Z",
+  "generatedAt": "2026-12-10T11:24:45.507Z",
   "status": "ok",
   "cafeterias": [
     {
@@ -14,10 +14,10 @@
       "sourceUrl": "https://west2-univ.jp/sp/menu.php?t=663252",
       "notice": "営業時間 平日11:00-19:30 土曜11:30-14:00 日祝休業",
       "status": "ok",
-      "itemCount": 46,
-      "lastUpdated": "2026-12-09T07:48:06.232Z",
-      "lastAttempt": "2026-12-09T07:48:06.232Z",
-      "lastSuccessfulUpdate": "2026-12-09T07:48:06.232Z",
+      "itemCount": 42,
+      "lastUpdated": "2026-12-10T11:24:45.507Z",
+      "lastAttempt": "2026-12-10T11:24:45.507Z",
+      "lastSuccessfulUpdate": "2026-12-10T11:24:45.507Z",
       "skipped": false
     },
     {
@@ -31,10 +31,10 @@
       "sourceUrl": "https://west2-univ.jp/sp/menu.php?t=663258",
       "notice": "営業時間【朝食】8:00～9:00 【昼食】11:00～14:00",
       "status": "ok",
-      "itemCount": 36,
-      "lastUpdated": "2026-12-09T07:48:06.232Z",
-      "lastAttempt": "2026-12-09T07:48:06.232Z",
-      "lastSuccessfulUpdate": "2026-12-09T07:48:06.232Z",
+      "itemCount": 32,
+      "lastUpdated": "2026-12-10T11:24:45.507Z",
+      "lastAttempt": "2026-12-10T11:24:45.507Z",
+      "lastSuccessfulUpdate": "2026-12-10T11:24:45.507Z",
       "skipped": false
     },
     {
@@ -49,9 +49,9 @@
       "notice": "営業時間 平日11：30-13：30",
       "status": "ok",
       "itemCount": 25,
-      "lastUpdated": "2026-12-09T07:48:06.232Z",
-      "lastAttempt": "2026-12-09T07:48:06.232Z",
-      "lastSuccessfulUpdate": "2026-12-09T07:48:06.232Z",
+      "lastUpdated": "2026-12-10T11:24:45.507Z",
+      "lastAttempt": "2026-12-10T11:24:45.507Z",
+      "lastSuccessfulUpdate": "2026-12-10T11:24:45.507Z",
       "skipped": false
     }
   ]
