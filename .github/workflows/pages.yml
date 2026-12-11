@@ -26,12 +26,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  upload:
     # scraper が一部食堂で失敗しても部分更新は commit されるため、cancelled 以外は配信する
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled' }}
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       # workflow_run の github.sha は「トリガー元 run が開始した時点」の SHA で、
@@ -43,5 +40,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+
+  # 成果物の登録直後に配信側の一覧取得が空になる既知の競合を回避する。
+  # https://github.com/actions/deploy-pages/issues/451
+  # 配信だけ失敗した場合は、アップロードを繰り返さず deploy ジョブを再実行できる。
+  deploy:
+    needs: upload
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
