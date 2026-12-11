@@ -24,7 +24,7 @@
       "fiber": 0.8
     },
     "origin": "鶏肉（中国）キャベツ（中国）もやし（国産）大根（中国）里芋（中国）",
-    "scrapedAt": "2026-12-10T11:24:58.158Z",
+    "scrapedAt": "2026-12-11T12:12:23.105Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -33,31 +33,31 @@
     ]
   },
   {
-    "code": "611105",
-    "name": "さば生姜煮",
-    "nameEn": "Mackerel simmered with ginger",
+    "code": "611096",
+    "name": "さば味噌煮",
+    "nameEn": "Mackerel simmered in miso",
     "price": 253,
     "category": "main",
     "categoryJa": "主菜",
-    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/611105.png",
+    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/611096.png",
     "cafeteriaId": "663258",
     "nutrition": {
-      "energy": 199,
-      "protein": 16.5,
-      "fat": 14,
-      "carbs": 6.4,
+      "energy": 272,
+      "protein": 13,
+      "fat": 19.5,
+      "carbs": 8.8,
       "salt": 1,
-      "calcium": 8,
-      "iron": 1.1,
+      "calcium": 10,
+      "iron": 0.8,
       "vegetable": 0,
-      "vitaminA": 28,
-      "vitaminB1": 0.17,
+      "vitaminA": 32,
+      "vitaminB1": 0.1,
       "vitaminB2": 0.25,
       "vitaminC": 1,
       "fiber": 0.1
     },
-    "origin": "鯖（中国）",
-    "scrapedAt": "2026-12-10T11:24:58.840Z",
+    "origin": "鯖（ノルウェー）",
+    "scrapedAt": "2026-12-11T12:12:23.784Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -90,7 +90,7 @@
       "fiber": 2.5
     },
     "origin": "オクラ（インドネシア）鶏卵（国産）",
-    "scrapedAt": "2026-12-10T11:24:59.514Z",
+    "scrapedAt": "2026-12-11T12:12:24.475Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -123,7 +123,7 @@
       "fiber": 0
     },
     "origin": "鶏きも（国産）",
-    "scrapedAt": "2026-12-10T11:24:59.522Z",
+    "scrapedAt": "2026-12-11T12:12:24.497Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -156,7 +156,7 @@
       "fiber": 1.3
     },
     "origin": "じゃが芋（国産）玉葱（国産）牛肉（オーストラリア）",
-    "scrapedAt": "2026-12-10T11:24:58.841Z",
+    "scrapedAt": "2026-12-11T12:12:23.787Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -189,7 +189,7 @@
       "fiber": 1.8
     },
     "origin": "キャベツ（国産",
-    "scrapedAt": "2026-12-10T11:24:58.838Z",
+    "scrapedAt": "2026-12-11T12:12:24.492Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -222,7 +222,7 @@
       "fiber": 2.2
     },
     "origin": "小松菜（中国）人参（中国）油揚げ（中国製造）",
-    "scrapedAt": "2026-12-10T11:24:59.520Z",
+    "scrapedAt": "2026-12-11T12:12:24.484Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -255,7 +255,7 @@
       "fiber": 2.5
     },
     "origin": "豆腐（国内製造）オクラ（インドネシア）",
-    "scrapedAt": "2026-12-10T11:24:59.521Z",
+    "scrapedAt": "2026-12-11T12:12:25.169Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -288,7 +288,7 @@
       "fiber": 2.5
     },
     "origin": "ほうれん草（中国）ごま（中南米）",
-    "scrapedAt": "2026-12-10T11:25:00.219Z",
+    "scrapedAt": "2026-12-11T12:12:25.192Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -321,7 +321,7 @@
       "fiber": 3.8
     },
     "origin": "ひじき（中国",
-    "scrapedAt": "2026-12-10T11:25:00.223Z",
+    "scrapedAt": "2026-12-11T12:12:25.188Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -354,7 +354,7 @@
       "fiber": 1.8
     },
     "origin": "キャベツ（国産",
-    "scrapedAt": "2026-12-10T11:25:00.212Z",
+    "scrapedAt": "2026-12-11T12:12:25.855Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -387,7 +387,7 @@
       "fiber": 0.8
     },
     "origin": "チーズロール（国内製造）",
-    "scrapedAt": "2026-12-10T11:24:58.835Z",
+    "scrapedAt": "2026-12-11T12:12:23.786Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -420,7 +420,7 @@
       "fiber": 2
     },
     "origin": "大豆もやし（国産）鶏肉（中国）",
-    "scrapedAt": "2026-12-10T11:25:00.203Z",
+    "scrapedAt": "2026-12-11T12:12:25.183Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -453,7 +453,7 @@
       "fiber": 2.2
     },
     "origin": "豚肉（メキシコ）大根（中国）里芋（中国）玉葱（中国）人参（中国）ごぼう（中国）",
-    "scrapedAt": "2026-12-10T11:25:00.903Z",
+    "scrapedAt": "2026-12-11T12:12:25.869Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -486,7 +486,7 @@
       "fiber": 1
     },
     "origin": "若布（中国）豆腐（国内製造）葱（中国）",
-    "scrapedAt": "2026-12-10T11:25:00.894Z",
+    "scrapedAt": "2026-12-11T12:12:25.862Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -519,7 +519,7 @@
       "fiber": 2.3
     },
     "origin": "さつま芋（国産）",
-    "scrapedAt": "2026-12-10T11:25:02.949Z",
+    "scrapedAt": "2026-12-11T12:12:27.906Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -552,7 +552,7 @@
       "fiber": 0.3
     },
     "origin": "生乳（国産）パインアップル（フィリピン）パパイヤ（フィリピン）ナタデココ（フィリピン）",
-    "scrapedAt": "2026-12-10T11:25:02.955Z",
+    "scrapedAt": "2026-12-11T12:12:27.907Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -585,7 +585,7 @@
       "fiber": 0
     },
     "origin": "小麦粉（国内製造）南瓜ペースト（国内製造）",
-    "scrapedAt": "2026-12-10T11:25:02.963Z",
+    "scrapedAt": "2026-12-11T12:12:28.583Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -618,7 +618,7 @@
       "fiber": 0.4
     },
     "origin": "乳製品（国内製造）ナチュラルチーズ（オーストラリア）",
-    "scrapedAt": "2026-12-10T11:25:02.938Z",
+    "scrapedAt": "2026-12-11T12:12:27.901Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -651,7 +651,7 @@
       "fiber": 3
     },
     "origin": "精白米（国産）豚肉（チリ",
-    "scrapedAt": "2026-12-10T11:25:02.267Z",
+    "scrapedAt": "2026-12-11T12:12:27.226Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -684,7 +684,7 @@
       "fiber": 3
     },
     "origin": "精白米（国産）豚肉（チリ",
-    "scrapedAt": "2026-12-10T11:25:02.275Z",
+    "scrapedAt": "2026-12-11T12:12:27.228Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -717,7 +717,7 @@
       "fiber": 3
     },
     "origin": "精白米（国産）かつお（国産）オクラ（インドネシア）",
-    "scrapedAt": "2026-12-10T11:25:01.598Z",
+    "scrapedAt": "2026-12-11T12:12:27.219Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -750,7 +750,7 @@
       "fiber": 3
     },
     "origin": "精白米（国産）かつお（国産）オクラ（インドネシア）",
-    "scrapedAt": "2026-12-10T11:25:02.257Z",
+    "scrapedAt": "2026-12-11T12:12:27.221Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -783,7 +783,7 @@
       "fiber": 2.5
     },
     "origin": "うどん（国内製造）",
-    "scrapedAt": "2026-12-10T11:25:01.587Z",
+    "scrapedAt": "2026-12-11T12:12:26.548Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -816,7 +816,7 @@
       "fiber": 2.8
     },
     "origin": "そば（国内製造）",
-    "scrapedAt": "2026-12-10T11:25:01.593Z",
+    "scrapedAt": "2026-12-11T12:12:26.550Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -849,7 +849,7 @@
       "fiber": 2.5
     },
     "origin": "うどん（国内製造）蓮根（中国",
-    "scrapedAt": "2026-12-10T11:25:00.919Z",
+    "scrapedAt": "2026-12-11T12:12:26.538Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -882,7 +882,7 @@
       "fiber": 2.8
     },
     "origin": "そば（国内製造）蓮根（中国",
-    "scrapedAt": "2026-12-10T11:25:01.577Z",
+    "scrapedAt": "2026-12-11T12:12:26.541Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -915,11 +915,44 @@
       "fiber": 2.8
     },
     "origin": "中華麺（国内製造）鶏卵（国産）豚肉（スペイン）キャベツ（国産",
-    "scrapedAt": "2026-12-10T11:25:00.912Z",
+    "scrapedAt": "2026-12-11T12:12:25.871Z",
     "_estimated": [
       {
         "key": "fiber",
         "source": "食品成分表 八訂 01127 そば ゆで (250g) + 具材"
+      }
+    ]
+  },
+  {
+    "code": "621013",
+    "name": "とり天おろしだれ",
+    "nameEn": "Fried chicken with japanese radish sauce",
+    "price": 297,
+    "category": "main",
+    "categoryJa": "主菜",
+    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/621013.png",
+    "cafeteriaId": "663258",
+    "nutrition": {
+      "energy": 297,
+      "protein": 17.2,
+      "fat": 16.9,
+      "carbs": 18.8,
+      "salt": 1.5,
+      "calcium": 15,
+      "iron": 0.5,
+      "vegetable": 10,
+      "vitaminA": 67,
+      "vitaminB1": 0.06,
+      "vitaminB2": 0.09,
+      "vitaminC": 2,
+      "fiber": 0.8
+    },
+    "origin": "鶏肉（中国",
+    "scrapedAt": "2026-12-11T12:12:23.101Z",
+    "_estimated": [
+      {
+        "key": "fiber",
+        "source": "category-fallback:main"
       }
     ]
   },
@@ -948,7 +981,7 @@
       "fiber": 1.5
     },
     "origin": "豚肉（ブラジル）玉葱（中国）",
-    "scrapedAt": "2026-12-10T11:24:58.156Z",
+    "scrapedAt": "2026-12-11T12:12:23.103Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -981,7 +1014,7 @@
       "fiber": 1.2
     },
     "origin": "鶏肉（国産）玉葱（中国）",
-    "scrapedAt": "2026-12-10T11:24:58.159Z",
+    "scrapedAt": "2026-12-11T12:12:23.782Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1014,7 +1047,7 @@
       "fiber": 0.3
     },
     "origin": "鶏肉（中国）トマト（アメリカ",
-    "scrapedAt": "2026-12-10T11:24:58.154Z",
+    "scrapedAt": "2026-12-11T12:12:23.106Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1037,7 +1070,7 @@
       "vitaminB2": 0.15
     },
     "origin": null,
-    "scrapedAt": "2026-12-10T11:25:02.284Z",
+    "scrapedAt": "2026-12-11T12:12:27.917Z",
     "_estimated": [
       {
         "key": "fiber",
