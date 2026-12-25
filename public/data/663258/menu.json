@@ -24,11 +24,44 @@
       "fiber": 1.8
     },
     "origin": "豚肉（ブラジル）じゃが芋（中国）玉葱（中国）人参（中国）",
-    "scrapedAt": "2026-12-24T03:35:01.153Z",
+    "scrapedAt": "2026-12-25T03:17:38.269Z",
     "_estimated": [
       {
         "key": "fiber",
         "source": "食品成分表 八訂 18045 ビーフシチュー類 (200g)"
+      }
+    ]
+  },
+  {
+    "code": "611096",
+    "name": "さば味噌煮",
+    "nameEn": "Mackerel simmered in miso",
+    "price": 253,
+    "category": "main",
+    "categoryJa": "主菜",
+    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/611096.png",
+    "cafeteriaId": "663258",
+    "nutrition": {
+      "energy": 272,
+      "protein": 13,
+      "fat": 19.5,
+      "carbs": 8.8,
+      "salt": 1,
+      "calcium": 10,
+      "iron": 0.8,
+      "vegetable": 0,
+      "vitaminA": 32,
+      "vitaminB1": 0.1,
+      "vitaminB2": 0.25,
+      "vitaminC": 1,
+      "fiber": 0.1
+    },
+    "origin": "鯖（ノルウェー）",
+    "scrapedAt": "2026-12-25T03:17:38.926Z",
+    "_estimated": [
+      {
+        "key": "fiber",
+        "source": "食品成分表 八訂 10154 さば 生 (80g切身)"
       }
     ]
   },
@@ -57,7 +90,7 @@
       "fiber": 0.1
     },
     "origin": "鯖（中国）",
-    "scrapedAt": "2026-12-24T03:35:01.804Z",
+    "scrapedAt": "2026-12-25T03:17:38.925Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -90,7 +123,7 @@
       "fiber": 2.5
     },
     "origin": "オクラ（インドネシア）鶏卵（国産）",
-    "scrapedAt": "2026-12-24T03:35:02.455Z",
+    "scrapedAt": "2026-12-25T03:17:39.584Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -99,64 +132,31 @@
     ]
   },
   {
-    "code": "612005",
-    "name": "牛肉コロッケ",
-    "nameEn": "Fried beef croquette",
+    "code": "612008",
+    "name": "ハッシュポテト",
+    "nameEn": "Petit hashed browns",
     "price": 132,
     "category": "main",
     "categoryJa": "主菜",
-    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/612005.png",
+    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/612008.png",
     "cafeteriaId": "663258",
     "nutrition": {
-      "energy": 226,
-      "protein": 3,
-      "fat": 14.6,
-      "carbs": 21.1,
-      "salt": 0.6,
-      "calcium": 7,
+      "energy": 130,
+      "protein": 1.4,
+      "fat": 6.9,
+      "carbs": 14.7,
+      "salt": 0.8,
+      "calcium": 4,
       "iron": 0.4,
-      "vegetable": 1,
+      "vegetable": 0,
       "vitaminA": 0,
       "vitaminB1": 0.05,
       "vitaminB2": 0.02,
-      "vitaminC": 6,
-      "fiber": 1.3
-    },
-    "origin": "じゃが芋（国産）牛肉（オーストラリア",
-    "scrapedAt": "2026-12-24T03:35:02.452Z",
-    "_estimated": [
-      {
-        "key": "fiber",
-        "source": "食品成分表 八訂 18006 コロッケ (じゃが芋主体、70g)"
-      }
-    ]
-  },
-  {
-    "code": "612010",
-    "name": "ちくわの磯辺揚げ",
-    "nameEn": "Fried roll of grilled fish paste",
-    "price": 132,
-    "category": "main",
-    "categoryJa": "主菜",
-    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/612010.png",
-    "cafeteriaId": "663258",
-    "nutrition": {
-      "energy": 98,
-      "protein": 8.1,
-      "fat": 3.3,
-      "carbs": 8.9,
-      "salt": 1.4,
-      "calcium": 10,
-      "iron": 0.7,
-      "vegetable": 0,
-      "vitaminA": 0,
-      "vitaminB1": 0.03,
-      "vitaminB2": 0.05,
-      "vitaminC": 0,
+      "vitaminC": 7,
       "fiber": 0.8
     },
-    "origin": "タイ製造",
-    "scrapedAt": "2026-12-24T03:35:01.806Z",
+    "origin": "じゃが芋（ベルギー",
+    "scrapedAt": "2026-12-25T03:17:39.581Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -189,7 +189,7 @@
       "fiber": 1.8
     },
     "origin": "キャベツ（国産",
-    "scrapedAt": "2026-12-24T03:35:02.454Z",
+    "scrapedAt": "2026-12-25T03:17:39.583Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -222,7 +222,7 @@
       "fiber": 2.2
     },
     "origin": "小松菜（中国）人参（中国）油揚げ（中国製造）",
-    "scrapedAt": "2026-12-24T03:35:03.119Z",
+    "scrapedAt": "2026-12-25T03:17:40.246Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -255,7 +255,7 @@
       "fiber": 2
     },
     "origin": "枝豆（中国）鶏肉（中国）とうもろこし（タイ）",
-    "scrapedAt": "2026-12-24T03:35:03.127Z",
+    "scrapedAt": "2026-12-25T03:17:40.256Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -288,7 +288,7 @@
       "fiber": 3.1
     },
     "origin": "ブロッコリー（中国）ピーナッツ（アメリカ",
-    "scrapedAt": "2026-12-24T03:35:03.131Z",
+    "scrapedAt": "2026-12-25T03:17:40.262Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -321,7 +321,7 @@
       "fiber": 2
     },
     "origin": "豆腐（国内製造）胡瓜（中国）",
-    "scrapedAt": "2026-12-24T03:35:03.771Z",
+    "scrapedAt": "2026-12-25T03:17:40.265Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -354,7 +354,7 @@
       "fiber": 2.5
     },
     "origin": "ほうれん草（中国）",
-    "scrapedAt": "2026-12-24T03:35:03.782Z",
+    "scrapedAt": "2026-12-25T03:17:40.912Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -387,7 +387,7 @@
       "fiber": 1.8
     },
     "origin": "南瓜（中国",
-    "scrapedAt": "2026-12-24T03:35:03.788Z",
+    "scrapedAt": "2026-12-25T03:17:40.922Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -420,44 +420,11 @@
       "fiber": 1.8
     },
     "origin": "キャベツ（国産",
-    "scrapedAt": "2026-12-24T03:35:03.792Z",
+    "scrapedAt": "2026-12-25T03:17:40.928Z",
     "_estimated": [
       {
         "key": "fiber",
         "source": "食品成分表 八訂 複合 生野菜サラダ (80g)"
-      }
-    ]
-  },
-  {
-    "code": "612226",
-    "name": "4種のチーズ春巻き",
-    "nameEn": "Fried spring roll with cheese",
-    "price": 143,
-    "category": "main",
-    "categoryJa": "主菜",
-    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/612226.png",
-    "cafeteriaId": "663258",
-    "nutrition": {
-      "energy": 143,
-      "protein": 130,
-      "fat": 13,
-      "carbs": 167,
-      "salt": 3.8,
-      "calcium": 10,
-      "iron": 0.8,
-      "vegetable": 15.2,
-      "vitaminA": 15,
-      "vitaminB1": 0.02,
-      "vitaminB2": 0.03,
-      "vitaminC": 0,
-      "fiber": 0.8
-    },
-    "origin": "チーズロール（国内製造）",
-    "scrapedAt": "2026-12-24T03:35:02.448Z",
-    "_estimated": [
-      {
-        "key": "fiber",
-        "source": "category-fallback:main"
       }
     ]
   },
@@ -486,7 +453,7 @@
       "fiber": 1.3
     },
     "origin": "生乳（国産：北海道）チーズ（国産：北海道製造）",
-    "scrapedAt": "2026-12-24T03:35:01.805Z",
+    "scrapedAt": "2026-12-25T03:17:38.928Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -519,7 +486,7 @@
       "fiber": 1.8
     },
     "origin": "キャベツ（国産",
-    "scrapedAt": "2026-12-24T03:35:03.106Z",
+    "scrapedAt": "2026-12-25T03:17:39.585Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -552,7 +519,7 @@
       "fiber": 2.2
     },
     "origin": "豚肉（メキシコ）大根（中国）里芋（中国）玉葱（中国）人参（中国）ごぼう（中国）",
-    "scrapedAt": "2026-12-24T03:35:04.424Z",
+    "scrapedAt": "2026-12-25T03:17:40.933Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -585,44 +552,11 @@
       "fiber": 1
     },
     "origin": "若布（中国）豆腐（国内製造）葱（中国）",
-    "scrapedAt": "2026-12-24T03:35:04.431Z",
+    "scrapedAt": "2026-12-25T03:17:41.569Z",
     "_estimated": [
       {
         "key": "fiber",
         "source": "食品成分表 八訂 複合 わかめ豆腐みそ汁 (200mL)"
-      }
-    ]
-  },
-  {
-    "code": "615004",
-    "name": "生チョコケーキ",
-    "nameEn": "Raw chocolate cake",
-    "price": 165,
-    "category": "dessert",
-    "categoryJa": "デザート",
-    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/615004.png",
-    "cafeteriaId": "663258",
-    "nutrition": {
-      "energy": 98,
-      "protein": 1.5,
-      "fat": 5.9,
-      "carbs": 9.6,
-      "salt": 0,
-      "calcium": 16,
-      "iron": 0.3,
-      "vegetable": 0,
-      "vitaminA": 32,
-      "vitaminB1": 0.02,
-      "vitaminB2": 0.05,
-      "vitaminC": 0,
-      "fiber": 0.4
-    },
-    "origin": "液卵（国産",
-    "scrapedAt": "2026-12-24T03:35:07.020Z",
-    "_estimated": [
-      {
-        "key": "fiber",
-        "source": "食品成分表 八訂 15073 洋菓子類平均 (60g)"
       }
     ]
   },
@@ -651,7 +585,7 @@
       "fiber": 2.3
     },
     "origin": "さつま芋（国産）",
-    "scrapedAt": "2026-12-24T03:35:06.372Z",
+    "scrapedAt": "2026-12-25T03:17:43.541Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -684,7 +618,7 @@
       "fiber": 0.3
     },
     "origin": "生乳（国産）パインアップル（フィリピン）パパイヤ（フィリピン）ナタデココ（フィリピン）",
-    "scrapedAt": "2026-12-24T03:35:06.379Z",
+    "scrapedAt": "2026-12-25T03:17:43.551Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -717,7 +651,7 @@
       "fiber": 0.4
     },
     "origin": "小麦粉（国内製造）チョコレート（国内製造）",
-    "scrapedAt": "2026-12-24T03:35:06.383Z",
+    "scrapedAt": "2026-12-25T03:17:42.898Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -750,7 +684,7 @@
       "fiber": 0.4
     },
     "origin": "液卵（国内製造）乳製品（国内製造）",
-    "scrapedAt": "2026-12-24T03:35:07.025Z",
+    "scrapedAt": "2026-12-25T03:17:43.555Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -783,7 +717,7 @@
       "fiber": 0.3
     },
     "origin": "精白米（国産）鶏肉（中国）",
-    "scrapedAt": "2026-12-24T03:35:05.723Z",
+    "scrapedAt": "2026-12-25T03:17:42.237Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -816,7 +750,7 @@
       "fiber": 0.3
     },
     "origin": "精白米（国産）鶏肉（中国",
-    "scrapedAt": "2026-12-24T03:35:05.725Z",
+    "scrapedAt": "2026-12-25T03:17:42.243Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -849,7 +783,7 @@
       "fiber": 3
     },
     "origin": "精白米（国産）かつお（国産）オクラ（インドネシア）",
-    "scrapedAt": "2026-12-24T03:35:05.732Z",
+    "scrapedAt": "2026-12-25T03:17:42.882Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -882,7 +816,7 @@
       "fiber": 3
     },
     "origin": "精白米（国産）かつお（国産）オクラ（インドネシア）",
-    "scrapedAt": "2026-12-24T03:35:05.735Z",
+    "scrapedAt": "2026-12-25T03:17:42.894Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -900,22 +834,22 @@
     "imageUrl": "https://west2-univ.jp/menu_img/png_sp/617059.png",
     "cafeteriaId": "663258",
     "nutrition": {
-      "energy": 457,
+      "energy": 521,
       "protein": 11.2,
-      "fat": 4.2,
+      "fat": 11.4,
       "carbs": 93.4,
       "salt": 5,
       "calcium": 29,
-      "iron": 0.8,
+      "iron": 0.7,
       "vegetable": 36,
       "vitaminA": 66,
       "vitaminB1": 0.12,
       "vitaminB2": 0.07,
-      "vitaminC": 6,
+      "vitaminC": 5,
       "fiber": 2.5
     },
     "origin": "うどん（国内製造）玉葱（国産）人参（国産）じゃが芋（国産）",
-    "scrapedAt": "2026-12-24T03:35:05.072Z",
+    "scrapedAt": "2026-12-25T03:17:41.582Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -933,22 +867,22 @@
     "imageUrl": "https://west2-univ.jp/menu_img/png_sp/617060.png",
     "cafeteriaId": "663258",
     "nutrition": {
-      "energy": 432,
+      "energy": 496,
       "protein": 16.4,
-      "fat": 4.6,
+      "fat": 11.8,
       "carbs": 80.9,
       "salt": 4.6,
       "calcium": 34,
-      "iron": 2.1,
+      "iron": 2,
       "vegetable": 36,
       "vitaminA": 66,
       "vitaminB1": 0.22,
       "vitaminB2": 0.1,
-      "vitaminC": 6,
+      "vitaminC": 5,
       "fiber": 2.8
     },
     "origin": "そば（国内製造）玉葱（国産）人参（国産）じゃが芋（国産）",
-    "scrapedAt": "2026-12-24T03:35:05.078Z",
+    "scrapedAt": "2026-12-25T03:17:41.588Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -981,7 +915,7 @@
       "fiber": 2.5
     },
     "origin": "うどん（国内製造）",
-    "scrapedAt": "2026-12-24T03:35:05.083Z",
+    "scrapedAt": "2026-12-25T03:17:42.226Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1014,40 +948,7 @@
       "fiber": 2.8
     },
     "origin": "そば（国内製造）",
-    "scrapedAt": "2026-12-24T03:35:05.087Z",
-    "_estimated": [
-      {
-        "key": "fiber",
-        "source": "食品成分表 八訂 01127 そば ゆで (250g) + 具材"
-      }
-    ]
-  },
-  {
-    "code": "617216",
-    "name": "油そば",
-    "nameEn": "Soupless ramen with roasted pork and half boiled egg in spicy chinese sauce",
-    "price": 550,
-    "category": "noodle",
-    "categoryJa": "麺類",
-    "imageUrl": "https://west2-univ.jp/menu_img/png_sp/617216.png",
-    "cafeteriaId": "663258",
-    "nutrition": {
-      "energy": 613,
-      "protein": 24.5,
-      "fat": 23.5,
-      "carbs": 76,
-      "salt": 4.7,
-      "calcium": 67,
-      "iron": 2.5,
-      "vegetable": 20,
-      "vitaminA": 91,
-      "vitaminB1": 0.28,
-      "vitaminB2": 0.32,
-      "vitaminC": 9,
-      "fiber": 2.8
-    },
-    "origin": "中華麺（国内製造）鶏卵（国産）豚肉（スペイン）キャベツ（国産",
-    "scrapedAt": "2026-12-24T03:35:04.436Z",
+    "scrapedAt": "2026-12-25T03:17:42.236Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1080,7 +981,7 @@
       "fiber": 3
     },
     "origin": "中華麺（国内製造）豚肉（スペイン）鶏卵（国産）",
-    "scrapedAt": "2026-12-24T03:35:04.439Z",
+    "scrapedAt": "2026-12-25T03:17:41.580Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1113,7 +1014,7 @@
       "fiber": 0.4
     },
     "origin": "豚肉（国産",
-    "scrapedAt": "2026-12-24T03:35:01.151Z",
+    "scrapedAt": "2026-12-25T03:17:38.266Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1146,7 +1047,7 @@
       "fiber": 0.4
     },
     "origin": "豚肉（ブラジル）玉葱（中国）",
-    "scrapedAt": "2026-12-24T03:35:01.150Z",
+    "scrapedAt": "2026-12-25T03:17:38.268Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1179,7 +1080,7 @@
       "fiber": 0.5
     },
     "origin": "鶏肉（国産）",
-    "scrapedAt": "2026-12-24T03:35:01.154Z",
+    "scrapedAt": "2026-12-25T03:17:38.265Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1212,7 +1113,7 @@
       "fiber": 1.2
     },
     "origin": "鶏肉（国産）玉葱（中国）大根（国産）",
-    "scrapedAt": "2026-12-24T03:35:01.798Z",
+    "scrapedAt": "2026-12-25T03:17:38.924Z",
     "_estimated": [
       {
         "key": "fiber",
@@ -1235,7 +1136,7 @@
       "vitaminB2": 0.15
     },
     "origin": null,
-    "scrapedAt": "2026-12-24T03:35:06.378Z",
+    "scrapedAt": "2026-12-25T03:17:42.902Z",
     "_estimated": [
       {
         "key": "fiber",
