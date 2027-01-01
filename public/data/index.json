@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T03:47:35.025Z",
-  "generatedAt": "2026-12-31T03:47:35.025Z",
+  "lastUpdated": "2027-01-01T03:55:02.698Z",
+  "generatedAt": "2027-01-01T03:55:02.698Z",
   "status": "ok",
   "cafeterias": [
     {
@@ -15,9 +15,9 @@
       "notice": "営業時間 平日11:00-19:30 土曜11:30-14:00 日祝休業",
       "status": "ok",
       "itemCount": 45,
-      "lastUpdated": "2026-12-31T03:47:35.025Z",
-      "lastAttempt": "2026-12-31T03:47:35.025Z",
-      "lastSuccessfulUpdate": "2026-12-31T03:47:35.025Z",
+      "lastUpdated": "2027-01-01T03:55:02.698Z",
+      "lastAttempt": "2027-01-01T03:55:02.698Z",
+      "lastSuccessfulUpdate": "2027-01-01T03:55:02.698Z",
       "skipped": false
     },
     {
@@ -32,9 +32,9 @@
       "notice": "営業時間【朝食】8:00～9:00 【昼食】11:00～14:00",
       "status": "ok",
       "itemCount": 46,
-      "lastUpdated": "2026-12-31T03:47:35.025Z",
-      "lastAttempt": "2026-12-31T03:47:35.025Z",
-      "lastSuccessfulUpdate": "2026-12-31T03:47:35.025Z",
+      "lastUpdated": "2027-01-01T03:55:02.698Z",
+      "lastAttempt": "2027-01-01T03:55:02.698Z",
+      "lastSuccessfulUpdate": "2027-01-01T03:55:02.698Z",
       "skipped": false
     },
     {
@@ -49,9 +49,9 @@
       "notice": "営業時間 平日11：30-13：30",
       "status": "ok",
       "itemCount": 30,
-      "lastUpdated": "2026-12-31T03:47:35.025Z",
-      "lastAttempt": "2026-12-31T03:47:35.025Z",
-      "lastSuccessfulUpdate": "2026-12-31T03:47:35.025Z",
+      "lastUpdated": "2027-01-01T03:55:02.698Z",
+      "lastAttempt": "2027-01-01T03:55:02.698Z",
+      "lastSuccessfulUpdate": "2027-01-01T03:55:02.698Z",
       "skipped": false
     }
   ]
